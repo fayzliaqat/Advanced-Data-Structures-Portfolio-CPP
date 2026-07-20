@@ -1,28 +1,246 @@
-# 💻 Advanced Data Structures & Algorithmic Simulations (C++)
+# 💻 Advanced Data Structures Portfolio C++
 
-A comprehensive portfolio showcasing the implementation of advanced core data structures, low-level memory handling, and operational simulation engines built entirely in C++. 
+A C++ portfolio repository containing two console-based projects focused on advanced data structures and algorithmic problem solving.
 
-Rather than relying purely on pre-built library models, these projects emphasize strict algorithmic design, optimization patterns, and custom memory-linked architectures.
+The repository includes:
 
----
+1. **Smart Multi-Level Parking Management System**
+2. **AVL Tree Library Database**
 
-## 🚘 Project 1: Smart Multi-Level Parking Management System
-A dynamic simulation engine mapping a multi-floor parking complex using mixed data linear systems to maximize queue throughput and space allocation.
-
-### ⚙️ Architecture Blueprint
-* **LIFO Floor Allocators (`std::stack`):** Each parking floor is modeled as a Last-In, First-Out matrix stack, simulating standard bumper-to-bumper vehicle confinement where retrieval triggers temporary element popping and restacking sequences.
-* **FIFO Traffic Processor (`std::queue`):** Manages immediate entry bottlenecks via a First-In, First-Out processing array to guarantee fair queue processing for incoming vehicles.
-* **Custom Dynamic Overflow Matrix (`Waitlist`):** A custom structural linked-list using explicit pointers (`Node*`) and nodes (`carID`) to handle backup vehicles when all garage nodes hit maximum capacity thresholds.
-* **Continuous Allocation Buffer (`ParkedCars`):** Implements manual low-level sequential block arrays for historical space logging. Employs an aggressive memory growth heuristic (`resize()`) executing continuous pointer allocation swaps and linear element block migrations.
+Both projects were developed to practice data structures such as stacks, queues, linked lists, dynamic arrays, trees, pointers, and self-balancing algorithms.
 
 ---
 
-## 📚 Project 2: Self-Balancing AVL Tree Library Database
-A high-performance book database tracking publications across explicit inventory parameters with guaranteed $O(\log n)$ search, insertion, and structural pruning efficiencies.
+## 📌 Project Overview
 
-### ⚙️ Algorithmic Design & Capabilities
-* **Memory Optimization:** Custom structured node layout (`Book_Node`) managing explicit structural metadata including primary keys (ISBN parameters), text tracking vectors (Title/Author indicators), and tree metadata variables (Height tracking).
-* **Automatic Tree Balancing Loops:** Calculates strict node index variables (Left-Height minus Right-Height operations) at every mutation. Employs recursive restructuring pointer re-arrangements to resolve mutations automatically across all standard cases:
-  * **Single Rotations:** Left-Left (LL) and Right-Right (RR) configurations driven by single-pivot edge updates.
-  * **Double Rotations:** Left-Right (LR) and Right-Left (RL) discrepancies utilizing consecutive cross-rotational adjustments.
-* **Algorithmic Subroutines:** Implements tree traversal algorithms (Inorder paths) for data streams, iterative minimum search routines (Inorder Successor tracking) for custom structural nodes, and discrete interval searching to evaluate range limits.
+This repository is a collection of academic C++ data structure projects. Each project solves a different problem using a specific set of data structures.
+
+The first project simulates a multi-level parking system. It uses stacks, queues, linked lists, and dynamic arrays to manage cars, parking floors, overflow handling, and parked vehicle records.
+
+The second project implements an AVL tree based library database. It supports book insertion, deletion, searching, and inorder traversal while keeping the tree balanced.
+
+---
+
+# 1️⃣ Smart Multi-Level Parking Management System
+
+## 🚗 Overview
+
+The Smart Parking System simulates how cars can be parked and removed from a multi-level parking facility. It demonstrates how multiple data structures can work together inside one system.
+
+## ✨ Features
+
+- Multiple parking floors
+- Stack-based parking structure on each floor
+- Queue-based incoming car management
+- Linked-list based overflow waitlist
+- Dynamic array for parked car records
+- Add cars to parking floors
+- Remove cars from parking floors
+- Display floor status
+- Display overflow waitlist
+- Display parked car records
+
+## 🧠 Data Structures Used
+
+| Data Structure | Purpose |
+|---|---|
+| Stack | Represents cars parked on a floor in LIFO order |
+| Queue | Handles cars waiting to enter |
+| Linked List | Stores overflow cars when parking is full |
+| Dynamic Array | Stores details of currently parked cars |
+| Classes | Organizes parking floor, waitlist, and car data |
+
+## 🧩 Main Components
+
+- `Node` — represents a single car in the overflow waitlist
+- `Waitlist` — linked list structure for overflow cars
+- `ParkingFloor` — represents one parking floor using a stack
+- `ParkedCars` — dynamic array based structure for parked car details
+
+---
+
+# 2️⃣ AVL Tree Library Database
+
+## 📚 Overview
+
+The AVL Library Database is a C++ project that stores book records inside a self-balancing AVL tree.
+
+Each book record contains:
+
+- ISBN
+- Title
+- Author
+
+The AVL tree keeps itself balanced after insertion and deletion, allowing efficient searching and traversal.
+
+## ✨ Features
+
+- Insert new book records
+- Search books by ISBN
+- Delete books by ISBN
+- Display all books using inorder traversal
+- Prevent duplicate ISBN records
+- Automatically balance the tree after insertions and deletions
+
+## 🧠 Data Structures Used
+
+| Data Structure | Purpose |
+|---|---|
+| AVL Tree | Stores book records in balanced form |
+| Tree Nodes | Store ISBN, title, author, height, and child pointers |
+| Pointers | Connect left and right child nodes |
+| Rotations | Maintain AVL balance |
+| Recursion | Used for insertion, deletion, search, and traversal |
+
+## 🔁 AVL Rotations Implemented
+
+- Left Left Rotation
+- Right Right Rotation
+- Left Right Rotation
+- Right Left Rotation
+
+These rotations keep the tree height balanced and maintain efficient searching, insertion, and deletion.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|---|---|
+| Programming Language | C++ |
+| Interface | Console / Terminal |
+| Concepts | Data Structures, Pointers, Dynamic Memory, Trees |
+| Compiler | g++ / MinGW / Code::Blocks / Dev-C++ |
+
+---
+
+## 📁 Project Structure
+
+```text
+Advanced-Data-Structures-Portfolio-CPP/
+│
+├── 1_Smart_Parking_System/
+│   └── main.cpp
+│
+├── 2_AVL_Library_Database/
+│   └── main.cpp
+│
+└── README.md
+```
+
+---
+
+## 🚀 How to Run Locally
+
+### 1. Install a C++ Compiler
+
+```bash
+g++ --version
+```
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/fayzliaqat/Advanced-Data-Structures-Portfolio-CPP.git
+cd Advanced-Data-Structures-Portfolio-CPP
+```
+
+---
+
+## ▶️ Run Project 1: Smart Parking System
+
+```bash
+cd 1_Smart_Parking_System
+g++ main.cpp -o parking_system
+```
+
+#### Windows
+
+```bash
+parking_system.exe
+```
+
+#### macOS / Linux
+
+```bash
+./parking_system
+```
+
+---
+
+## ▶️ Run Project 2: AVL Library Database
+
+From the repository root:
+
+```bash
+cd 2_AVL_Library_Database
+g++ main.cpp -o avl_library
+```
+
+#### Windows
+
+```bash
+avl_library.exe
+```
+
+#### macOS / Linux
+
+```bash
+./avl_library
+```
+
+---
+
+## ✅ Concepts Demonstrated
+
+- Stack operations
+- Queue operations
+- Linked list insertion and deletion
+- Dynamic memory allocation
+- Dynamic array resizing
+- Classes and objects
+- Pointers
+- Tree nodes
+- Binary search tree logic
+- AVL tree balancing
+- Recursive insertion and deletion
+- Inorder traversal
+- Searching by key
+- Memory cleanup
+
+---
+
+## ✅ Current Status
+
+This repository is complete as an academic data structures portfolio. It contains working console-based implementations of a smart parking simulation and an AVL tree library database.
+
+---
+
+## ⚠️ Limitations
+
+- Console-based only
+- No graphical interface
+- No file/database persistence
+- Projects run separately
+- Input validation can be improved
+- Code can be further modularized into header and source files
+
+---
+
+## 🔮 Future Improvements
+
+- Add one main launcher for both projects
+- Save and load data from files
+- Add better input validation
+- Improve comments in AVL rotation logic
+- Add parking fee calculation
+- Add vehicle type categories
+- Add search filters for the library database
+- Separate implementation into `.h` and `.cpp` files
+
+---
+
+## 👨‍💻 Author
+
+**Fayz Liaqat**  
+Artificial Intelligence Student
